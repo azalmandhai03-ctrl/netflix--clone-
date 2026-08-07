@@ -1,0 +1,35 @@
+body{
+    background-image: url(netflix.jpeg);
+}
+h1{
+    color: white;
+}
+h3{
+    color: white;
+}
+p{
+    color: white;
+}
+button{
+    background-color: red;
+}
+button{
+    border: none;
+}
+main{
+    text-align: center;
+    margin-top: 150px;
+}
+footer{
+    text-align: center;
+}
+.logo{
+    width: 150px;
+    height: auto;
+}
+
+.sign in button{
+    background-color: red;
+    color: white;
+    border: none;
+}
